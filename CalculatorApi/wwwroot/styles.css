@@ -1,0 +1,52 @@
+CSS CODE_____
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #1e1e2e;
+  font-family: Arial, sans-serif;
+}
+
+.calculator {
+  background: #2b2b3c;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  width: 280px;
+}
+
+#display {
+  width: 100%;
+  height: 60px;
+  font-size: 28px;
+  text-align: right;
+  margin-bottom: 15px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #181825;
+  color: #fff;
+  box-sizing: border-box;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  height: 55px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  background: #3b3b52;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover { background: #4c4c68; }
+.operator { background: #f38ba8; color: #1e1e2e; font-weight: bold; }
+.equals { background: #a6e3a1; color: #1e1e2e; grid-row: span 2; height: 100%; }
+.zero { grid-column: span 2; }
