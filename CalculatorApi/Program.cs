@@ -1,3 +1,4 @@
+
 using CalculatorApi.Services;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -13,7 +14,9 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
 }
 
-app.UseHttpsRedirection();
+app.UseDefaultFiles();
+app.UseStaticFiles();
+
 app.MapControllers();
 
 app.Run();

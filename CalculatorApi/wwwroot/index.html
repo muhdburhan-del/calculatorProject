@@ -1,19 +1,25 @@
-HTML 
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Calculator</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burhan Calculator</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
   <div class="calculator">
+    <h2>Burhan Calculator</h2>
+
     <input type="text" id="display" disabled>
+
+    <p id="error-message" role="alert" aria-live="polite" hidden></p>
+
     <div class="buttons">
-      <button onclick="clearDisplay()" class="operator">C</button>
+      <button onclick="clearDisplay()" class="operator">AC</button>
+      <button onclick="deleteLast()" class="operator">DEL</button>
       <button onclick="appendValue('/')" class="operator">÷</button>
       <button onclick="appendValue('*')" class="operator">×</button>
-      <button onclick="deleteLast()" class="operator">⌫</button>
 
       <button onclick="appendValue('7')">7</button>
       <button onclick="appendValue('8')">8</button>
@@ -34,7 +40,7 @@ HTML
       <button onclick="appendValue('.')">.</button>
     </div>
   </div>
+
   <script src="script.js"></script>
 </body>
 </html>
-
